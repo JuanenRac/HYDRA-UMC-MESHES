@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- **The README follows the universal layout of the family:** the eight READMEs are written from a source in HYDRA-UMC-DOCS (banner, description, honesty paragraph, At a glance, Project status, Overview, Role, Architecture, Quick start, Testing, Repository Structure, Roadmap and Known limits, Related Projects, Documentation, Contributing, Author and Licence), with an architecture picture and a repository-structure picture drawn from `docs/architecture.json` and `docs/structure.json`. The repository also gains `CONTRIBUTING.md`, `SUPPORT.md` and `CODE_OF_CONDUCT.md`.
 - **The content of the archive can be checked before it is unpacked, and a copy of the manifest can be compared:** `verify_pack.py --archive-members FILE.tgz` reads the archive as a stream and refuses links, files the manifest does not list, wrong sizes or SHA-256 and missing files; `--consumer-manifest PATH` says which entries of another program's copy of `meshes.pack.json` differ. `SHA256SUMS.txt` now lists the manifest itself.
 
 ## [0.1.1]
