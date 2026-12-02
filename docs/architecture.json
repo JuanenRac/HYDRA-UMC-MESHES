@@ -1,0 +1,93 @@
+{
+  "repo": "HYDRA-UMC-MESHES",
+  "ecosystem": "hydra",
+  "tagline": "The shared 3D meshes, published once with a SHA-256 manifest.",
+  "description": "HYDRA-UMC-MESHES holds the manifest and the checksums of the mesh package. The check compares them and verifies a downloaded archive and the folder it was unpacked into; STUDIO and SUITE download the package from the release.",
+  "columns": [
+    "WHO USES IT",
+    "THIS REPOSITORY",
+    "WHAT IT TALKS TO"
+  ],
+  "nodes": [
+    {
+      "id": "studio",
+      "column": 0,
+      "level": "untested",
+      "title": "HYDRA-UMC-STUDIO",
+      "lines": [
+        "downloads the package",
+        "on demand"
+      ]
+    },
+    {
+      "id": "suite",
+      "column": 0,
+      "level": "untested",
+      "title": "HYDRA-UMC-SUITE",
+      "lines": [
+        "downloads the package",
+        "on demand"
+      ]
+    },
+    {
+      "id": "man",
+      "column": 1,
+      "level": "tested",
+      "title": "manifest + checksums",
+      "lines": [
+        "SHA-256 and size of the",
+        "archive and each mesh"
+      ],
+      "code": [
+        "meshes.pack.json",
+        "SHA256SUMS.txt"
+      ]
+    },
+    {
+      "id": "chk",
+      "column": 1,
+      "level": "tested",
+      "title": "verify_pack.py",
+      "lines": [
+        "manifest, archive,",
+        "members, unpacked folder"
+      ],
+      "code": [
+        "tools/verify_pack.py"
+      ]
+    },
+    {
+      "id": "rel",
+      "column": 2,
+      "level": "untested",
+      "title": "release meshes-1",
+      "lines": [
+        "hydra-umc-meshes-1.tgz;",
+        "not downloaded by the apps yet"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "studio",
+      "to": "man",
+      "level": "untested"
+    },
+    {
+      "from": "suite",
+      "to": "man",
+      "level": "untested"
+    },
+    {
+      "from": "chk",
+      "to": "man",
+      "level": "tested"
+    },
+    {
+      "from": "man",
+      "to": "rel",
+      "level": "untested"
+    }
+  ],
+  "footer": "Tested with archives made by a generator; the apps have not downloaded the real package yet."
+}

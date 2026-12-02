@@ -1,0 +1,224 @@
+{
+  "repo": "HYDRA-UMC-MESHES",
+  "ecosystem": "hydra",
+  "svg": "en",
+  "exempt": [
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "LICENSE",
+    "LICENSE.md"
+  ],
+  "cards": [
+    {
+      "name": {
+        "en": "folders",
+        "es": "carpetas",
+        "de": "Ordner",
+        "fr": "dossiers",
+        "it": "cartelle",
+        "ja": "フォルダ",
+        "zh": "文件夹",
+        "pt": "pastas"
+      },
+      "kind": "group",
+      "span": 3,
+      "accent": "a",
+      "columns": 2,
+      "rows": [
+        {
+          "name": "tests/",
+          "desc": {
+            "en": "tests of the check, with archives made by a generator",
+            "es": "pruebas de la comprobación, con archivos hechos por un generador",
+            "de": "Tests der Prüfung, mit von einem Generator erzeugten Archiven",
+            "fr": "tests de la vérification, avec des archives faites par un générateur",
+            "it": "test del controllo, con archivi creati da un generatore",
+            "ja": "ジェネレーターで作ったアーカイブを使う検査のテスト",
+            "zh": "检查的测试，使用由生成器制作的压缩包",
+            "pt": "testes da verificação, com arquivos feitos por um gerador"
+          },
+          "tree_desc": {
+            "en": "tests of the check: the manifest, the archive, the unpacked folder and a simulated download",
+            "es": "pruebas de la comprobación: el manifiesto, el archivo, la carpeta desempaquetada y una descarga simulada",
+            "de": "Tests der Prüfung: Manifest, Archiv, entpackter Ordner und ein simulierter Download",
+            "fr": "tests de la vérification : le manifeste, l'archive, le dossier décompressé et un téléchargement simulé",
+            "it": "test del controllo: il manifesto, l'archivio, la cartella estratta e un download simulato",
+            "ja": "検査のテスト：マニフェスト、アーカイブ、展開先フォルダー、シミュレーションしたダウンロード",
+            "zh": "检查的测试：清单、压缩包、解压后的文件夹和模拟下载",
+            "pt": "testes da verificação: o manifesto, o arquivo, a pasta descompactada e uma descarga simulada"
+          }
+        },
+        {
+          "name": "tools/",
+          "desc": {
+            "en": "the check of the package and the shared tools",
+            "es": "la comprobación del paquete y las herramientas compartidas",
+            "de": "die Prüfung des Pakets und die gemeinsamen Werkzeuge",
+            "fr": "la vérification du paquet et les outils partagés",
+            "it": "il controllo del pacchetto e gli strumenti condivisi",
+            "ja": "パッケージの検査と共有ツール",
+            "zh": "包的检查和共用工具",
+            "pt": "a verificação do pacote e as ferramentas partilhadas"
+          },
+          "tree_desc": {
+            "en": "verify_pack.py (the check of the package) and the tools shared with the family",
+            "es": "verify_pack.py (la comprobación del paquete) y las herramientas compartidas con la familia",
+            "de": "verify_pack.py (die Prüfung des Pakets) und die mit der Familie geteilten Werkzeuge",
+            "fr": "verify_pack.py (la vérification du paquet) et les outils partagés avec la famille",
+            "it": "verify_pack.py (il controllo del pacchetto) e gli strumenti condivisi con la famiglia",
+            "ja": "verify_pack.py（パッケージの検査）とファミリーと共有するツール",
+            "zh": "verify_pack.py（包的检查）以及与本系列共用的工具",
+            "pt": "verify_pack.py (a verificação do pacote) e as ferramentas partilhadas com a família"
+          }
+        },
+        {
+          "name": "docs/",
+          "desc": {
+            "en": "the files the pictures are drawn from",
+            "es": "los ficheros de los que se dibujan las imágenes",
+            "de": "die Dateien, aus denen die Bilder gezeichnet werden",
+            "fr": "les fichiers dont les images sont dessinées",
+            "it": "i file da cui sono disegnate le immagini",
+            "ja": "図の元になるファイル",
+            "zh": "绘制图片所用的文件",
+            "pt": "os ficheiros de que as imagens são desenhadas"
+          },
+          "tree_desc": {
+            "en": "architecture.json and structure.json, the sources of the two pictures",
+            "es": "architecture.json y structure.json, las fuentes de las dos imágenes",
+            "de": "architecture.json und structure.json, die Quellen der beiden Bilder",
+            "fr": "architecture.json et structure.json, les sources des deux images",
+            "it": "architecture.json e structure.json, le sorgenti delle due immagini",
+            "ja": "architecture.json と structure.json、2 つの図の元",
+            "zh": "architecture.json 和 structure.json，两张图片的来源",
+            "pt": "architecture.json e structure.json, as fontes das duas imagens"
+          }
+        },
+        {
+          "name": "images/",
+          "desc": {
+            "en": "banner and diagrams",
+            "es": "banner y diagramas",
+            "de": "Banner und Diagramme",
+            "fr": "bannière et diagrammes",
+            "it": "banner e diagrammi",
+            "ja": "バナーと図",
+            "zh": "横幅和图表",
+            "pt": "faixa e diagramas"
+          }
+        },
+        {
+          "name": ".github/",
+          "desc": {
+            "en": "CI workflows and issue templates",
+            "es": "workflows de CI y plantillas de incidencias",
+            "de": "CI-Workflows und Issue-Vorlagen",
+            "fr": "workflows de CI et modèles de tickets",
+            "it": "workflow di CI e modelli di segnalazione",
+            "ja": "CI ワークフローと Issue テンプレート",
+            "zh": "CI 工作流和问题模板",
+            "pt": "workflows de CI e modelos de problemas"
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "project files",
+        "es": "ficheros del proyecto",
+        "de": "Projektdateien",
+        "fr": "fichiers du projet",
+        "it": "file del progetto",
+        "ja": "プロジェクトのファイル",
+        "zh": "项目文件",
+        "pt": "ficheiros do projeto"
+      },
+      "kind": "group",
+      "span": 3,
+      "accent": "c",
+      "columns": 2,
+      "rows": [
+        {
+          "name": "meshes.pack.json",
+          "desc": {
+            "en": "package manifest: hashes and sizes",
+            "es": "manifiesto del paquete: hashes y tamaños",
+            "de": "Paketmanifest: Hashes und Größen",
+            "fr": "manifeste du paquet : hachages et tailles",
+            "it": "manifesto del pacchetto: hash e dimensioni",
+            "ja": "パッケージのマニフェスト：ハッシュとサイズ",
+            "zh": "包清单：哈希与大小",
+            "pt": "manifesto do pacote: hashes e tamanhos"
+          }
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "desc": {
+            "en": "SHA-256 of the archive and of the manifest",
+            "es": "SHA-256 del archivo y del manifiesto",
+            "de": "SHA-256 des Archivs und des Manifests",
+            "fr": "SHA-256 de l'archive et du manifeste",
+            "it": "SHA-256 dell'archivio e del manifesto",
+            "ja": "アーカイブとマニフェストの SHA-256",
+            "zh": "压缩包和清单的 SHA-256",
+            "pt": "SHA-256 do arquivo e do manifesto"
+          }
+        },
+        {
+          "name": "VERSION",
+          "desc": {
+            "en": "the version of the repository",
+            "es": "la versión del repositorio",
+            "de": "die Version des Repositorys",
+            "fr": "la version du dépôt",
+            "it": "la versione del repository",
+            "ja": "リポジトリのバージョン",
+            "zh": "仓库的版本",
+            "pt": "a versão do repositório"
+          }
+        },
+        {
+          "name": "hydra-umc.project.json",
+          "desc": {
+            "en": "manifest: version, maturity, family",
+            "es": "manifiesto: versión, madurez, familia",
+            "de": "Manifest: Version, Reifegrad, Familie",
+            "fr": "manifeste : version, maturité, famille",
+            "it": "manifesto: versione, maturità, famiglia",
+            "ja": "マニフェスト：バージョン、成熟度、ファミリー",
+            "zh": "清单：版本、成熟度、系列",
+            "pt": "manifesto: versão, maturidade, família"
+          }
+        },
+        {
+          "name": "bump_manifest_version.py",
+          "desc": {
+            "en": "syncs the version of hydra-umc.project.json",
+            "es": "sincroniza la versión de hydra-umc.project.json",
+            "de": "gleicht die Version von hydra-umc.project.json ab",
+            "fr": "synchronise la version de hydra-umc.project.json",
+            "it": "sincronizza la versione di hydra-umc.project.json",
+            "ja": "hydra-umc.project.json のバージョンを同期",
+            "zh": "同步 hydra-umc.project.json 的版本",
+            "pt": "sincroniza a versão de hydra-umc.project.json"
+          }
+        },
+        {
+          "name": "CHANGELOG.md",
+          "desc": {
+            "en": "what changed in each version",
+            "es": "qué cambió en cada versión",
+            "de": "was sich in jeder Version geändert hat",
+            "fr": "ce qui a changé à chaque version",
+            "it": "cosa è cambiato in ogni versione",
+            "ja": "各バージョンでの変更点",
+            "zh": "每个版本的变更",
+            "pt": "o que mudou em cada versão"
+          }
+        }
+      ]
+    }
+  ]
+}
