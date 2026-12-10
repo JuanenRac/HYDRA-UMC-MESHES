@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- **No compiled Python file is versioned:** two `.pyc` files were removed from the repository, `.gitignore` keeps them out and a test fails if one is tracked again.
+
 ## [0.1.2]
 
 - **The README follows the universal layout of the family:** the eight READMEs are written from a source in HYDRA-UMC-DOCS (banner, description, honesty paragraph, At a glance, Project status, Overview, Role, Architecture, Quick start, Testing, Repository Structure, Roadmap and Known limits, Related Projects, Documentation, Contributing, Author and Licence), with an architecture picture and a repository-structure picture drawn from `docs/architecture.json` and `docs/structure.json`. The repository also gains `CONTRIBUTING.md`, `SUPPORT.md` and `CODE_OF_CONDUCT.md`.
