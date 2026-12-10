@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.1.3] - Hardening and fixes
 
 - **No compiled Python file is versioned:** two `.pyc` files were removed from the repository, `.gitignore` keeps them out and a test fails if one is tracked again.
 
