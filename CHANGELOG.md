@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- **No workflow runs on a timer any more:** the scheduled triggers (and the notice sent to the central dashboard, where there was one) are removed, so GitHub Actions only works on the software of this repository when it changes or when a person starts it.
+
 ## [0.1.3] - Hardening and fixes
 
 - **No compiled Python file is versioned:** two `.pyc` files were removed from the repository, `.gitignore` keeps them out and a test fails if one is tracked again.
