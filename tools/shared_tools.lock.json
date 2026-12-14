@@ -7,7 +7,6 @@
     ".github/ISSUE_TEMPLATE/hardware-validation.yml": "b7a91cfbba5b2ddbbcce188114bd0dca2c6b323c6ee1bd22490c58c93bd1b434",
     ".github/ISSUE_TEMPLATE/improvement.yml": "f94bba6979199d97656d3e521b4f6b28755f0bd29da128230e82c1f02fb463af",
     ".github/PULL_REQUEST_TEMPLATE.md": "355978d6171e953cc6a7f11bd6bf46dbed43627be64d7ad32bde2c99f5751295",
-    ".github/workflows/dashboard-dispatch.yml": "3d5217a90b7f4ac86004ab73acb3d7b89a840a4c5ab9c60b25a4b701fa301118",
     "bump_manifest_version.py": "25cc896936eabf025810c2ee4cf81a250e6ef4a64b2d59c789859a7f2b913cb6",
     "tools/hydra_project_tool.py": "ed789839aa5bed60ed59bd481a9c9a6bf8d3f34e21cab341c92edd9d7ff3ec95",
     "tools/lessons_lint.py": "1b6e941119ca7a3162b9e39cfec6dbcce39accd22231f031a9179adec73e245b",
