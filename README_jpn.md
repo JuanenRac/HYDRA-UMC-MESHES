@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 テスト
 
-`python -m pytest tests -q` で自動テスト 72 件を実行します。シード固定のジェネレーターで本物のアーカイブを作り、マニフェストとアーカイブを一度に一通りずつ壊して、壊れた箇所がすべて指摘されることを求めます。ハードウェアもネットワークも不要です。ワークフロー「Package tests」は変更のたびに行・分岐カバレッジ付きでこれを実行し、`tools/verify_pack.py` に 100 % の下限を課します。CI の基本検査は本物のマニフェストに対して `python tools/verify_pack.py` を実行します。
+`python -m pytest tests -q` で自動テスト 72 件を実行します。シード固定のジェネレーターで本物のアーカイブを作り、マニフェストとアーカイブを一度に一通りずつ壊して、壊れた箇所がすべて指摘されることを求めます。ハードウェアもネットワークも不要です。ワークフロー「Package tests」は変更のたびに行・分岐カバレッジ付きでこれを実行し、`tools/verify_pack.py` に 95 % の下限を課します。CI の基本検査は本物のマニフェストに対して `python tools/verify_pack.py` を実行します。
 
 ## 📂 リポジトリの構成
 
@@ -151,7 +151,7 @@ HYDRA-UMC-MESHES/
 
 *コアバックエンド&クライアント*
 - **[HYDRA-UMC-ANDROID-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-ANDROID-CONTROL)** — 生体認証ログインとペアリングされた Wear OS コンパニオンを備えたネイティブ Android 制御アプリ。
-- **[HYDRA-UMC-IOS-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-IOS-CONTROL)** — リアルタイム WebSocket 同期を備えた iOS/iPadOS 制御アプリ(Flutter)。
+- **[HYDRA-UMC-IOS-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-IOS-CONTROL)** — リアルタイム WebSocket 同期を備えた iOS/iPadOS 制御アプリ(SwiftUI)。
 - **[HYDRA-UMC-DSI](https://github.com/JuanenRac/HYDRA-UMC-DSI)** — 本体搭載の 7 インチ DSI タッチスクリーン向けネイティブタッチ UI、CM5 自体に組み込み。
 - **[HYDRA-UMC-EDITOR-URDF](https://github.com/JuanenRac/HYDRA-UMC-EDITOR-URDF)** — 完成したモデルを STUDIO 自身のカタログへ送信するデスクトップ用グラフィカル URDF 作成/編集ツール。
 - **[HYDRA-UMC-EDITOR-STL](https://github.com/JuanenRac/HYDRA-UMC-EDITOR-STL)** — HYDRA-UMC-EDITOR-URDF も編集する同じモデルカタログ内で、実在するパーツを変換/置換/削除/追加するデスクトップ STL モデルエディタ。

@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 Testing
 
-72 automated tests run with `python -m pytest tests -q`. They make real archives from a generator with a fixed seed, damage the manifest and the archives one way at a time and require every damage to be named; they need no hardware and no network. The workflow "Package tests" runs them on every change under line and branch coverage and holds a floor of 100 % on `tools/verify_pack.py`, and the CI baseline runs `python tools/verify_pack.py` on the real manifest.
+72 automated tests run with `python -m pytest tests -q`. They make real archives from a generator with a fixed seed, damage the manifest and the archives one way at a time and require every damage to be named; they need no hardware and no network. The workflow "Package tests" runs them on every change under line and branch coverage and holds a floor of 95 % on `tools/verify_pack.py`, and the CI baseline runs `python tools/verify_pack.py` on the real manifest.
 
 ## 📂 Repository Structure
 
@@ -151,7 +151,7 @@ This project is part of the HYDRA-UMC robotics ecosystem by the same author (Jua
 
 *Core Backend & Clients*
 - **[HYDRA-UMC-ANDROID-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-ANDROID-CONTROL)** — native Android control app with biometric login and a paired Wear OS companion.
-- **[HYDRA-UMC-IOS-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-IOS-CONTROL)** — iOS/iPadOS control app (Flutter) with real-time WebSocket sync.
+- **[HYDRA-UMC-IOS-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-IOS-CONTROL)** — iOS/iPadOS control app (SwiftUI) with real-time WebSocket sync.
 - **[HYDRA-UMC-DSI](https://github.com/JuanenRac/HYDRA-UMC-DSI)** — native touch UI for the onboard 7" DSI touchscreen, embedded on the CM5 itself.
 - **[HYDRA-UMC-EDITOR-URDF](https://github.com/JuanenRac/HYDRA-UMC-EDITOR-URDF)** — desktop graphical URDF creator/editor that pushes finished models into STUDIO's own catalog.
 - **[HYDRA-UMC-EDITOR-STL](https://github.com/JuanenRac/HYDRA-UMC-EDITOR-STL)** — desktop STL model editor, transforming/replacing/removing/adding real parts in the same model catalog HYDRA-UMC-EDITOR-URDF also edits.

@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 测试
 
-运行 `python -m pytest tests -q` 会执行 72 个自动测试。它们用固定种子的生成器制作真实的压缩包，每次以一种方式破坏清单和压缩包，并要求每一种破坏都被指出；不需要硬件，也不需要网络。工作流“Package tests”在每次改动时按行和分支覆盖率运行它们，并对 `tools/verify_pack.py` 保持 100 % 的下限；CI 基线则对真实清单运行 `python tools/verify_pack.py`。
+运行 `python -m pytest tests -q` 会执行 72 个自动测试。它们用固定种子的生成器制作真实的压缩包，每次以一种方式破坏清单和压缩包，并要求每一种破坏都被指出；不需要硬件，也不需要网络。工作流“Package tests”在每次改动时按行和分支覆盖率运行它们，并对 `tools/verify_pack.py` 保持 95 % 的下限；CI 基线则对真实清单运行 `python tools/verify_pack.py`。
 
 ## 📂 仓库结构
 
@@ -151,7 +151,7 @@ HYDRA-UMC-MESHES/
 
 *核心后端与客户端*
 - **[HYDRA-UMC-ANDROID-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-ANDROID-CONTROL)** — 具有生物识别登录和配对 Wear OS 伴侣应用的原生 Android 控制应用。
-- **[HYDRA-UMC-IOS-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-IOS-CONTROL)** — 具有实时 WebSocket 同步的 iOS/iPadOS 控制应用(Flutter)。
+- **[HYDRA-UMC-IOS-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-IOS-CONTROL)** — 具有实时 WebSocket 同步的 iOS/iPadOS 控制应用(SwiftUI)。
 - **[HYDRA-UMC-DSI](https://github.com/JuanenRac/HYDRA-UMC-DSI)** — 面向机载 7 英寸 DSI 触摸屏的原生触控界面，直接嵌入 CM5 本体。
 - **[HYDRA-UMC-EDITOR-URDF](https://github.com/JuanenRac/HYDRA-UMC-EDITOR-URDF)** — 将完成的模型推送到 STUDIO 自身目录的桌面版图形化 URDF 创建/编辑工具。
 - **[HYDRA-UMC-EDITOR-STL](https://github.com/JuanenRac/HYDRA-UMC-EDITOR-STL)** — 桌面 STL 模型编辑器，在 HYDRA-UMC-EDITOR-URDF 编辑的同一模型目录中变换/替换/移除/添加真实部件。
