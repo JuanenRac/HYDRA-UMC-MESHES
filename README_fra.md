@@ -19,14 +19,14 @@ GPL-3.0-or-later - see LICENSE
   <img src="https://img.shields.io/badge/Language-Python%203.12%2B-blue.svg" alt="Language">
   <img src="https://img.shields.io/badge/Data-STL%20%7C%20GLB-blueviolet.svg" alt="Data">
   <img src="https://img.shields.io/badge/Integrity-SHA--256-2ea44f.svg" alt="Integrity">
-  <img src="https://img.shields.io/badge/Tests-70%20passing-2ea44f.svg" alt="Tests">
+  <img src="https://img.shields.io/badge/Tests-72%20passing-2ea44f.svg" alt="Tests">
   <img src="https://img.shields.io/badge/Version-0.1.3-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-0F6CBD.svg" alt="Maturity">
 </p>
 
 ---
 
-**Vérification d'honnêteté - ce qui tourne réellement aujourd'hui :** la vérification du manifeste du paquet et de ses sommes, celle d'une archive téléchargée et du dossier où elle a été décompressée, et un téléchargement simulé qui échoue de toutes les façons dont un téléchargement échoue sont réels et testés (70 tests réussis). Le téléchargement du paquet depuis la vraie release par les applications n'a pas été exécuté, et ce dépôt ne contient aucun maillage, seulement le manifeste et ses sommes. Voir `CHANGELOG.md` pour ce qui a été livré exactement jusqu'ici.
+**Vérification d'honnêteté - ce qui tourne réellement aujourd'hui :** la vérification du manifeste du paquet et de ses sommes, celle d'une archive téléchargée et du dossier où elle a été décompressée, et un téléchargement simulé qui échoue de toutes les façons dont un téléchargement échoue sont réels et testés (72 tests réussis). Le téléchargement du paquet depuis la vraie release par les applications n'a pas été exécuté, et ce dépôt ne contient aucun maillage, seulement le manifeste et ses sommes. Voir `CHANGELOG.md` pour ce qui a été livré exactement jusqu'ici.
 
 ---
 
@@ -40,7 +40,7 @@ GPL-3.0-or-later - see LICENSE
 |---|---|
 | Version | `0.1.3` |
 | Maturité | Fonctionnel |
-| Tests | 70 (`python -m pytest tests -q`) |
+| Tests | 72 (`python -m pytest tests -q`) |
 | Technologie | GLB / JSON / SHA-256 / STL |
 | Sur matériel réel | Sans objet : rien ici ne s'exécute sur du matériel |
 
@@ -55,7 +55,7 @@ Chaque ligne est une partie de ce dépôt et le feu dit où elle en est aujourd'
 | Domaine | État | Ce que cela veut dire ici |
 |---|---|---|
 | Logiciel | 🟡 | Fonctionne pour son usage principal ; la vérification d'honnêteté de ce README liste ce qui manque encore |
-| Tests | 🟢 | 70 tests automatiques, exécutés à chaque modification |
+| Tests | 🟢 | 72 tests automatiques, exécutés à chaque modification |
 | Matériel réel | ⚪ | Sans objet : rien ici ne s'exécute sur du matériel |
 | Documentation | 🟢 | README en huit langues, vérifié par rapport au manifeste à chaque modification |
 
@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 Tests
 
-70 tests automatiques s'exécutent avec `python -m pytest tests -q`. Ils fabriquent de vraies archives avec un générateur à graine fixe, abîment le manifeste et les archives d'une seule façon à la fois et exigent que chaque dommage soit nommé ; ils n'ont besoin ni de matériel ni de réseau. Le workflow « Package tests » les exécute à chaque changement avec couverture de lignes et de branches et tient un plancher de 95 % sur `tools/verify_pack.py`, et la base du CI exécute `python tools/verify_pack.py` sur le vrai manifeste.
+72 tests automatiques s'exécutent avec `python -m pytest tests -q`. Ils fabriquent de vraies archives avec un générateur à graine fixe, abîment le manifeste et les archives d'une seule façon à la fois et exigent que chaque dommage soit nommé ; ils n'ont besoin ni de matériel ni de réseau. Le workflow « Package tests » les exécute à chaque changement avec couverture de lignes et de branches et tient un plancher de 100 % sur `tools/verify_pack.py`, et la base du CI exécute `python tools/verify_pack.py` sur le vrai manifeste.
 
 ## 📂 Structure du dépôt
 

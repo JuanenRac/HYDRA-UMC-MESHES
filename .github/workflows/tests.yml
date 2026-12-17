@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0-or-later - see LICENSE
 #
-# Runs the tests of the check of the package manifest (tests/) under line and branch coverage and holds the floor (95 %) on tools/verify_pack.py.
+# Runs the tests of the check of the package manifest (tests/) under line and branch coverage and holds the floor (100 %) on tools/verify_pack.py.
 # =============================================================================
 name: Package tests
 
@@ -35,4 +35,4 @@ jobs:
       - name: Run the tests under coverage
         run: python -m coverage run --branch --include=tools/verify_pack.py -m pytest tests -q
       - name: Report the coverage and hold the floor
-        run: python -m coverage report -m --fail-under=95
+        run: python -m coverage report -m --fail-under=100

@@ -19,14 +19,14 @@ GPL-3.0-or-later - see LICENSE
   <img src="https://img.shields.io/badge/Language-Python%203.12%2B-blue.svg" alt="Language">
   <img src="https://img.shields.io/badge/Data-STL%20%7C%20GLB-blueviolet.svg" alt="Data">
   <img src="https://img.shields.io/badge/Integrity-SHA--256-2ea44f.svg" alt="Integrity">
-  <img src="https://img.shields.io/badge/Tests-70%20passing-2ea44f.svg" alt="Tests">
+  <img src="https://img.shields.io/badge/Tests-72%20passing-2ea44f.svg" alt="Tests">
   <img src="https://img.shields.io/badge/Version-0.1.3-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-0F6CBD.svg" alt="Maturity">
 </p>
 
 ---
 
-**Verifica di onestà - cosa gira davvero oggi:** il controllo del manifesto del pacchetto e delle sue somme, quello di un archivio scaricato e della cartella in cui è stato estratto, e un download simulato che fallisce in tutti i modi in cui un download può fallire sono reali e testati (70 test superati). Il download del pacchetto dalla release reale da parte delle app non è stato eseguito, e questo repository non contiene alcuna mesh, solo il manifesto e le sue somme. Vedi `CHANGELOG.md` per ciò che è stato consegnato finora.
+**Verifica di onestà - cosa gira davvero oggi:** il controllo del manifesto del pacchetto e delle sue somme, quello di un archivio scaricato e della cartella in cui è stato estratto, e un download simulato che fallisce in tutti i modi in cui un download può fallire sono reali e testati (72 test superati). Il download del pacchetto dalla release reale da parte delle app non è stato eseguito, e questo repository non contiene alcuna mesh, solo il manifesto e le sue somme. Vedi `CHANGELOG.md` per ciò che è stato consegnato finora.
 
 ---
 
@@ -40,7 +40,7 @@ GPL-3.0-or-later - see LICENSE
 |---|---|
 | Versione | `0.1.3` |
 | Maturità | Funzionale |
-| Test | 70 (`python -m pytest tests -q`) |
+| Test | 72 (`python -m pytest tests -q`) |
 | Tecnologia | GLB / JSON / SHA-256 / STL |
 | Su hardware reale | Non applicabile: nulla qui gira su hardware |
 
@@ -55,7 +55,7 @@ Ogni riga è una parte di questo repository e il semaforo dice a che punto è og
 | Area | Stato | Cosa significa qui |
 |---|---|---|
 | Software | 🟡 | Funziona per il suo scopo principale; la verifica di onestà di questo README elenca ciò che manca ancora |
-| Test | 🟢 | 70 test automatici, eseguiti a ogni modifica |
+| Test | 🟢 | 72 test automatici, eseguiti a ogni modifica |
 | Hardware reale | ⚪ | Non applicabile: nulla qui gira su hardware |
 | Documentazione | 🟢 | README in otto lingue, verificato rispetto al manifesto a ogni modifica |
 
@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 Test
 
-70 test automatici si eseguono con `python -m pytest tests -q`. Creano archivi reali con un generatore a seme fisso, danneggiano il manifesto e gli archivi in un solo modo alla volta e richiedono che ogni danno venga nominato; non richiedono né hardware né rete. Il workflow «Package tests» li esegue a ogni modifica con copertura di righe e rami e mantiene una soglia minima del 95 % su `tools/verify_pack.py`, e la base della CI esegue `python tools/verify_pack.py` sul manifesto reale.
+72 test automatici si eseguono con `python -m pytest tests -q`. Creano archivi reali con un generatore a seme fisso, danneggiano il manifesto e gli archivi in un solo modo alla volta e richiedono che ogni danno venga nominato; non richiedono né hardware né rete. Il workflow «Package tests» li esegue a ogni modifica con copertura di righe e rami e mantiene una soglia minima del 100 % su `tools/verify_pack.py`, e la base della CI esegue `python tools/verify_pack.py` sul manifesto reale.
 
 ## 📂 Struttura del repository
 

@@ -19,14 +19,14 @@ GPL-3.0-or-later - see LICENSE
   <img src="https://img.shields.io/badge/Language-Python%203.12%2B-blue.svg" alt="Language">
   <img src="https://img.shields.io/badge/Data-STL%20%7C%20GLB-blueviolet.svg" alt="Data">
   <img src="https://img.shields.io/badge/Integrity-SHA--256-2ea44f.svg" alt="Integrity">
-  <img src="https://img.shields.io/badge/Tests-70%20passing-2ea44f.svg" alt="Tests">
+  <img src="https://img.shields.io/badge/Tests-72%20passing-2ea44f.svg" alt="Tests">
   <img src="https://img.shields.io/badge/Version-0.1.3-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-0F6CBD.svg" alt="Maturity">
 </p>
 
 ---
 
-**Honesty check - what actually runs today:** the check of the package manifest and its checksums, the check of a downloaded archive and of the folder it was unpacked into, and a simulated download that fails in every way a download fails are real and tested (70 tests passing). The download of the package from the real release by the apps has not been run, and this repository holds no mesh itself, only the manifest and its checksums. See `CHANGELOG.md` for exactly what has shipped so far.
+**Honesty check - what actually runs today:** the check of the package manifest and its checksums, the check of a downloaded archive and of the folder it was unpacked into, and a simulated download that fails in every way a download fails are real and tested (72 tests passing). The download of the package from the real release by the apps has not been run, and this repository holds no mesh itself, only the manifest and its checksums. See `CHANGELOG.md` for exactly what has shipped so far.
 
 ---
 
@@ -40,7 +40,7 @@ GPL-3.0-or-later - see LICENSE
 |---|---|
 | Version | `0.1.3` |
 | Maturity | Functional |
-| Tests | 70 (`python -m pytest tests -q`) |
+| Tests | 72 (`python -m pytest tests -q`) |
 | Stack | GLB / JSON / SHA-256 / STL |
 | On real hardware | Not applicable: nothing here runs on hardware |
 
@@ -55,7 +55,7 @@ Each line is one part of this repository and the light says how far it is today.
 | Area | State | What it means here |
 |---|---|---|
 | Software | 🟡 | Works for its main purpose; the honesty check of this README lists what is still missing |
-| Tests | 🟢 | 70 automated tests, run on every change |
+| Tests | 🟢 | 72 automated tests, run on every change |
 | Real hardware | ⚪ | Not applicable: nothing here runs on hardware |
 | Documentation | 🟢 | README in eight languages, checked against the manifest on every change |
 
@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 Testing
 
-70 automated tests run with `python -m pytest tests -q`. They make real archives from a generator with a fixed seed, damage the manifest and the archives one way at a time and require every damage to be named; they need no hardware and no network. The workflow "Package tests" runs them on every change under line and branch coverage and holds a floor of 95 % on `tools/verify_pack.py`, and the CI baseline runs `python tools/verify_pack.py` on the real manifest.
+72 automated tests run with `python -m pytest tests -q`. They make real archives from a generator with a fixed seed, damage the manifest and the archives one way at a time and require every damage to be named; they need no hardware and no network. The workflow "Package tests" runs them on every change under line and branch coverage and holds a floor of 100 % on `tools/verify_pack.py`, and the CI baseline runs `python tools/verify_pack.py` on the real manifest.
 
 ## 📂 Repository Structure
 

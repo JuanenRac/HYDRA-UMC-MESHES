@@ -19,14 +19,14 @@ GPL-3.0-or-later - see LICENSE
   <img src="https://img.shields.io/badge/Language-Python%203.12%2B-blue.svg" alt="Language">
   <img src="https://img.shields.io/badge/Data-STL%20%7C%20GLB-blueviolet.svg" alt="Data">
   <img src="https://img.shields.io/badge/Integrity-SHA--256-2ea44f.svg" alt="Integrity">
-  <img src="https://img.shields.io/badge/Tests-70%20passing-2ea44f.svg" alt="Tests">
+  <img src="https://img.shields.io/badge/Tests-72%20passing-2ea44f.svg" alt="Tests">
   <img src="https://img.shields.io/badge/Version-0.1.3-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-0F6CBD.svg" alt="Maturity">
 </p>
 
 ---
 
-**Comprobación de honestidad - lo que funciona hoy:** la comprobación del manifiesto del paquete y de sus sumas, la de un archivo descargado y de la carpeta donde se desempaquetó, y una descarga simulada que falla de todas las maneras en que falla una descarga son reales y están probadas (70 pruebas superadas). La descarga del paquete desde la release real por las aplicaciones no se ha ejecutado, y este repositorio no guarda ninguna malla, solo el manifiesto y sus sumas. Mira `CHANGELOG.md` para ver exactamente qué se ha entregado hasta ahora.
+**Comprobación de honestidad - lo que funciona hoy:** la comprobación del manifiesto del paquete y de sus sumas, la de un archivo descargado y de la carpeta donde se desempaquetó, y una descarga simulada que falla de todas las maneras en que falla una descarga son reales y están probadas (72 pruebas superadas). La descarga del paquete desde la release real por las aplicaciones no se ha ejecutado, y este repositorio no guarda ninguna malla, solo el manifiesto y sus sumas. Mira `CHANGELOG.md` para ver exactamente qué se ha entregado hasta ahora.
 
 ---
 
@@ -40,7 +40,7 @@ GPL-3.0-or-later - see LICENSE
 |---|---|
 | Versión | `0.1.3` |
 | Madurez | Funcional |
-| Tests | 70 (`python -m pytest tests -q`) |
+| Tests | 72 (`python -m pytest tests -q`) |
 | Tecnología | GLB / JSON / SHA-256 / STL |
 | En hardware real | No aplica: nada de esto se ejecuta en hardware |
 
@@ -55,7 +55,7 @@ Cada línea es una parte de este repositorio y la luz dice hasta dónde llega ho
 | Área | Estado | Qué significa aquí |
 |---|---|---|
 | Software | 🟡 | Funciona para su propósito principal; la comprobación de honestidad de este README lista lo que aún falta |
-| Pruebas | 🟢 | 70 pruebas automáticas, ejecutadas en cada cambio |
+| Pruebas | 🟢 | 72 pruebas automáticas, ejecutadas en cada cambio |
 | Hardware real | ⚪ | No aplica: nada de esto se ejecuta en hardware |
 | Documentación | 🟢 | README en ocho idiomas, comprobado contra el manifiesto en cada cambio |
 
@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 Pruebas
 
-70 pruebas automáticas se ejecutan con `python -m pytest tests -q`. Fabrican archivos reales con un generador de semilla fija, dañan el manifiesto y los archivos de una sola forma cada vez y exigen que cada daño se nombre; no necesitan hardware ni red. El workflow «Package tests» las ejecuta en cada cambio con cobertura de líneas y ramas y mantiene un mínimo del 95 % en `tools/verify_pack.py`, y la base del CI ejecuta `python tools/verify_pack.py` sobre el manifiesto real.
+72 pruebas automáticas se ejecutan con `python -m pytest tests -q`. Fabrican archivos reales con un generador de semilla fija, dañan el manifiesto y los archivos de una sola forma cada vez y exigen que cada daño se nombre; no necesitan hardware ni red. El workflow «Package tests» las ejecuta en cada cambio con cobertura de líneas y ramas y mantiene un mínimo del 100 % en `tools/verify_pack.py`, y la base del CI ejecuta `python tools/verify_pack.py` sobre el manifiesto real.
 
 ## 📂 Estructura del repositorio
 
