@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 Tests
 
-72 tests automatiques s'exécutent avec `python -m pytest tests -q`. Ils fabriquent de vraies archives avec un générateur à graine fixe, abîment le manifeste et les archives d'une seule façon à la fois et exigent que chaque dommage soit nommé ; ils n'ont besoin ni de matériel ni de réseau. Le workflow « Package tests » les exécute à chaque changement avec couverture de lignes et de branches et tient un plancher de 100 % sur `tools/verify_pack.py`, et la base du CI exécute `python tools/verify_pack.py` sur le vrai manifeste.
+72 tests automatiques s'exécutent avec `python -m pytest tests -q`. Ils fabriquent de vraies archives avec un générateur à graine fixe, abîment le manifeste et les archives d'une seule façon à la fois et exigent que chaque dommage soit nommé ; ils n'ont besoin ni de matériel ni de réseau. Le workflow « Package tests » les exécute à chaque changement avec couverture de lignes et de branches et tient un plancher de 95 % sur `tools/verify_pack.py`, et la base du CI exécute `python tools/verify_pack.py` sur le vrai manifeste.
 
 ## 📂 Structure du dépôt
 
@@ -151,7 +151,7 @@ Ce projet fait partie de l'écosystème robotique HYDRA-UMC du même auteur (Jua
 
 *Backend Central & Clients*
 - **[HYDRA-UMC-ANDROID-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-ANDROID-CONTROL)** — application de contrôle Android native avec connexion biométrique et un compagnon Wear OS jumelé.
-- **[HYDRA-UMC-IOS-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-IOS-CONTROL)** — application de contrôle iOS/iPadOS (Flutter) avec synchronisation WebSocket en temps réel.
+- **[HYDRA-UMC-IOS-CONTROL](https://github.com/JuanenRac/HYDRA-UMC-IOS-CONTROL)** — application de contrôle iOS/iPadOS (SwiftUI) avec synchronisation WebSocket en temps réel.
 - **[HYDRA-UMC-DSI](https://github.com/JuanenRac/HYDRA-UMC-DSI)** — interface tactile native pour l'écran tactile DSI 7" embarqué, intégrée directement sur le CM5.
 - **[HYDRA-UMC-EDITOR-URDF](https://github.com/JuanenRac/HYDRA-UMC-EDITOR-URDF)** — créateur/éditeur graphique de bureau pour URDF qui envoie les modèles terminés vers le propre catalogue de STUDIO.
 - **[HYDRA-UMC-EDITOR-STL](https://github.com/JuanenRac/HYDRA-UMC-EDITOR-STL)** — éditeur de bureau de modèles STL, transformant/remplaçant/retirant/ajoutant de vraies pièces dans le même catalogue de modèles qu'édite aussi HYDRA-UMC-EDITOR-URDF.
