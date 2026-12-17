@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- **The shared project tool is refreshed:** `doctor` counts a CHANGELOG note written right under the version heading, and the ecosystem release check reports a clear problem when `repositories` is not a list.
 - **The README is regenerated from its source:** the iOS app is listed as SwiftUI, and the status table and the "At a glance" section carry 72 tests.
 
 - **The check of the package runs as a program under test, and its coverage floor is 100 %:** a test runs `tools/verify_pack.py` as the program it is and checks its exit status, which covers the last line that no test reached; the floor of the workflow `Package tests` goes from 95 % to 100 % (line and branch) and the eight READMEs say so.
