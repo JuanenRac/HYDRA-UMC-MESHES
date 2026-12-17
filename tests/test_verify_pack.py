@@ -190,3 +190,12 @@ def test_a_manifest_that_is_not_json_or_a_missing_file_is_an_error_and_not_a_pas
     (tmp_path / "meshes.pack.json").unlink()
     with pytest.raises(FileNotFoundError):
         verify_pack.check(tmp_path)
+
+
+def test_the_script_run_as_a_program_exits_with_the_status_of_the_check(monkeypatch):
+    import runpy
+
+    monkeypatch.setattr(sys, "argv", ["verify_pack.py"])
+    with pytest.raises(SystemExit) as stop:
+        runpy.run_path(str(Path(verify_pack.__file__)), run_name="__main__")
+    assert stop.value.code == 0

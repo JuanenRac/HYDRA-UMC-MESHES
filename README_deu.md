@@ -19,14 +19,14 @@ GPL-3.0-or-later - see LICENSE
   <img src="https://img.shields.io/badge/Language-Python%203.12%2B-blue.svg" alt="Language">
   <img src="https://img.shields.io/badge/Data-STL%20%7C%20GLB-blueviolet.svg" alt="Data">
   <img src="https://img.shields.io/badge/Integrity-SHA--256-2ea44f.svg" alt="Integrity">
-  <img src="https://img.shields.io/badge/Tests-70%20passing-2ea44f.svg" alt="Tests">
+  <img src="https://img.shields.io/badge/Tests-72%20passing-2ea44f.svg" alt="Tests">
   <img src="https://img.shields.io/badge/Version-0.1.3-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-0F6CBD.svg" alt="Maturity">
 </p>
 
 ---
 
-**Ehrlichkeitsprüfung - was heute wirklich läuft:** die Prüfung des Paketmanifests und seiner Prüfsummen, die Prüfung eines heruntergeladenen Archivs und des Ordners, in den es entpackt wurde, und ein simulierter Download, der auf jede Weise scheitert, auf die ein Download scheitert, sind echt und getestet (70 Tests bestehen). Der Download des Pakets aus dem echten Release durch die Apps wurde nicht ausgeführt, und dieses Repository enthält selbst kein Mesh, nur das Manifest und seine Prüfsummen. Was bisher ausgeliefert wurde, steht genau in `CHANGELOG.md`.
+**Ehrlichkeitsprüfung - was heute wirklich läuft:** die Prüfung des Paketmanifests und seiner Prüfsummen, die Prüfung eines heruntergeladenen Archivs und des Ordners, in den es entpackt wurde, und ein simulierter Download, der auf jede Weise scheitert, auf die ein Download scheitert, sind echt und getestet (72 Tests bestehen). Der Download des Pakets aus dem echten Release durch die Apps wurde nicht ausgeführt, und dieses Repository enthält selbst kein Mesh, nur das Manifest und seine Prüfsummen. Was bisher ausgeliefert wurde, steht genau in `CHANGELOG.md`.
 
 ---
 
@@ -40,7 +40,7 @@ GPL-3.0-or-later - see LICENSE
 |---|---|
 | Version | `0.1.3` |
 | Reifegrad | Funktionsfähig |
-| Tests | 70 (`python -m pytest tests -q`) |
+| Tests | 72 (`python -m pytest tests -q`) |
 | Technik | GLB / JSON / SHA-256 / STL |
 | Auf echter Hardware | Nicht zutreffend: nichts hiervon läuft auf Hardware |
 
@@ -55,7 +55,7 @@ Jede Zeile ist ein Teil dieses Repositorys, und die Ampel sagt, wie weit er heut
 | Bereich | Stand | Was das hier bedeutet |
 |---|---|---|
 | Software | 🟡 | Funktioniert für seinen Hauptzweck; die Ehrlichkeitsprüfung in diesem README nennt, was noch fehlt |
-| Tests | 🟢 | 70 automatische Tests, bei jeder Änderung ausgeführt |
+| Tests | 🟢 | 72 automatische Tests, bei jeder Änderung ausgeführt |
 | Echte Hardware | ⚪ | Nicht zutreffend: nichts hiervon läuft auf Hardware |
 | Dokumentation | 🟢 | README in acht Sprachen, bei jeder Änderung gegen das Manifest geprüft |
 
@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 Tests
 
-70 automatische Tests laufen mit `python -m pytest tests -q`. Sie erzeugen echte Archive mit einem Generator mit festem Seed, beschädigen Manifest und Archive jeweils auf eine Weise und verlangen, dass jeder Schaden benannt wird; sie brauchen weder Hardware noch Netz. Der Workflow „Package tests“ führt sie bei jeder Änderung mit Zeilen- und Zweigabdeckung aus und hält eine Untergrenze von 95 % für `tools/verify_pack.py`; die CI-Basis führt `python tools/verify_pack.py` auf dem echten Manifest aus.
+72 automatische Tests laufen mit `python -m pytest tests -q`. Sie erzeugen echte Archive mit einem Generator mit festem Seed, beschädigen Manifest und Archive jeweils auf eine Weise und verlangen, dass jeder Schaden benannt wird; sie brauchen weder Hardware noch Netz. Der Workflow „Package tests“ führt sie bei jeder Änderung mit Zeilen- und Zweigabdeckung aus und hält eine Untergrenze von 100 % für `tools/verify_pack.py`; die CI-Basis führt `python tools/verify_pack.py` auf dem echten Manifest aus.
 
 ## 📂 Struktur des Repositorys
 

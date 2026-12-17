@@ -19,14 +19,14 @@ GPL-3.0-or-later - see LICENSE
   <img src="https://img.shields.io/badge/Language-Python%203.12%2B-blue.svg" alt="Language">
   <img src="https://img.shields.io/badge/Data-STL%20%7C%20GLB-blueviolet.svg" alt="Data">
   <img src="https://img.shields.io/badge/Integrity-SHA--256-2ea44f.svg" alt="Integrity">
-  <img src="https://img.shields.io/badge/Tests-70%20passing-2ea44f.svg" alt="Tests">
+  <img src="https://img.shields.io/badge/Tests-72%20passing-2ea44f.svg" alt="Tests">
   <img src="https://img.shields.io/badge/Version-0.1.3-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-0F6CBD.svg" alt="Maturity">
 </p>
 
 ---
 
-**诚实性检查 - 今天真正能运行的内容：** 对包清单及其校验和的检查、对已下载压缩包及其解压文件夹的检查，以及一个以下载可能失败的各种方式而失败的模拟下载，都是真实且经过测试的（70 个测试通过）。应用从真实发布下载该包的流程尚未运行，并且本仓库自身不含任何网格，只有清单及其校验和。到目前为止交付了什么，请见 `CHANGELOG.md`。
+**诚实性检查 - 今天真正能运行的内容：** 对包清单及其校验和的检查、对已下载压缩包及其解压文件夹的检查，以及一个以下载可能失败的各种方式而失败的模拟下载，都是真实且经过测试的（72 个测试通过）。应用从真实发布下载该包的流程尚未运行，并且本仓库自身不含任何网格，只有清单及其校验和。到目前为止交付了什么，请见 `CHANGELOG.md`。
 
 ---
 
@@ -40,7 +40,7 @@ GPL-3.0-or-later - see LICENSE
 |---|---|
 | 版本 | `0.1.3` |
 | 成熟度 | 可用 |
-| 测试 | 70 (`python -m pytest tests -q`) |
+| 测试 | 72 (`python -m pytest tests -q`) |
 | 技术栈 | GLB / JSON / SHA-256 / STL |
 | 真实硬件 | 不适用：这里的内容不在硬件上运行 |
 
@@ -55,7 +55,7 @@ GPL-3.0-or-later - see LICENSE
 | 领域 | 状态 | 在这里的含义 |
 |---|---|---|
 | 软件 | 🟡 | 主要用途可用；本 README 中的诚实性检查列出了仍然缺少的内容 |
-| 测试 | 🟢 | 70 项自动测试，每次变更都会运行 |
+| 测试 | 🟢 | 72 项自动测试，每次变更都会运行 |
 | 真实硬件 | ⚪ | 不适用：这里的内容不在硬件上运行 |
 | 文档 | 🟢 | 八种语言的 README，每次变更都会与清单核对 |
 
@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 测试
 
-运行 `python -m pytest tests -q` 会执行 70 个自动测试。它们用固定种子的生成器制作真实的压缩包，每次以一种方式破坏清单和压缩包，并要求每一种破坏都被指出；不需要硬件，也不需要网络。工作流“Package tests”在每次改动时按行和分支覆盖率运行它们，并对 `tools/verify_pack.py` 保持 95 % 的下限；CI 基线则对真实清单运行 `python tools/verify_pack.py`。
+运行 `python -m pytest tests -q` 会执行 72 个自动测试。它们用固定种子的生成器制作真实的压缩包，每次以一种方式破坏清单和压缩包，并要求每一种破坏都被指出；不需要硬件，也不需要网络。工作流“Package tests”在每次改动时按行和分支覆盖率运行它们，并对 `tools/verify_pack.py` 保持 100 % 的下限；CI 基线则对真实清单运行 `python tools/verify_pack.py`。
 
 ## 📂 仓库结构
 

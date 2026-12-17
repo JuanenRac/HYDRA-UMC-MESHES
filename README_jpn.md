@@ -19,14 +19,14 @@ GPL-3.0-or-later - see LICENSE
   <img src="https://img.shields.io/badge/Language-Python%203.12%2B-blue.svg" alt="Language">
   <img src="https://img.shields.io/badge/Data-STL%20%7C%20GLB-blueviolet.svg" alt="Data">
   <img src="https://img.shields.io/badge/Integrity-SHA--256-2ea44f.svg" alt="Integrity">
-  <img src="https://img.shields.io/badge/Tests-70%20passing-2ea44f.svg" alt="Tests">
+  <img src="https://img.shields.io/badge/Tests-72%20passing-2ea44f.svg" alt="Tests">
   <img src="https://img.shields.io/badge/Version-0.1.3-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-functional-0F6CBD.svg" alt="Maturity">
 </p>
 
 ---
 
-**正直さの確認 - 現時点で実際に動くもの：** パッケージのマニフェストとそのチェックサムの検査、ダウンロードしたアーカイブと展開先フォルダーの検査、そしてダウンロードが起こりうるあらゆる形で失敗するシミュレーションは実際に動作し、テスト済みです（70 件のテストが成功）。アプリが実際のリリースからパッケージをダウンロードする動作は実行しておらず、このリポジトリ自体にメッシュはなく、あるのはマニフェストとそのチェックサムだけです。これまでに出荷した内容は `CHANGELOG.md` を参照してください。
+**正直さの確認 - 現時点で実際に動くもの：** パッケージのマニフェストとそのチェックサムの検査、ダウンロードしたアーカイブと展開先フォルダーの検査、そしてダウンロードが起こりうるあらゆる形で失敗するシミュレーションは実際に動作し、テスト済みです（72 件のテストが成功）。アプリが実際のリリースからパッケージをダウンロードする動作は実行しておらず、このリポジトリ自体にメッシュはなく、あるのはマニフェストとそのチェックサムだけです。これまでに出荷した内容は `CHANGELOG.md` を参照してください。
 
 ---
 
@@ -40,7 +40,7 @@ GPL-3.0-or-later - see LICENSE
 |---|---|
 | バージョン | `0.1.3` |
 | 成熟度 | 機能する |
-| テスト | 70 (`python -m pytest tests -q`) |
+| テスト | 72 (`python -m pytest tests -q`) |
 | 技術 | GLB / JSON / SHA-256 / STL |
 | 実機での確認 | 対象外：ここにあるものはハードウェア上では動きません |
 
@@ -55,7 +55,7 @@ GPL-3.0-or-later - see LICENSE
 | 領域 | 状態 | ここでの意味 |
 |---|---|---|
 | ソフトウェア | 🟡 | 主な目的では動作します。足りない点はこの README の正直さの確認に書かれています |
-| テスト | 🟢 | 自動テスト 70 件。変更のたびに実行されます |
+| テスト | 🟢 | 自動テスト 72 件。変更のたびに実行されます |
 | 実機 | ⚪ | 対象外：ここにあるものはハードウェア上では動きません |
 | ドキュメント | 🟢 | 8 言語の README。変更のたびにマニフェストと照合されます |
 
@@ -94,7 +94,7 @@ cbba8a5eccb97ad2017acc7d01a936999ec6bc99f8858921cc110ccc76ebb375  hydra-umc-mesh
 
 ## 🧪 テスト
 
-`python -m pytest tests -q` で自動テスト 70 件を実行します。シード固定のジェネレーターで本物のアーカイブを作り、マニフェストとアーカイブを一度に一通りずつ壊して、壊れた箇所がすべて指摘されることを求めます。ハードウェアもネットワークも不要です。ワークフロー「Package tests」は変更のたびに行・分岐カバレッジ付きでこれを実行し、`tools/verify_pack.py` に 95 % の下限を課します。CI の基本検査は本物のマニフェストに対して `python tools/verify_pack.py` を実行します。
+`python -m pytest tests -q` で自動テスト 72 件を実行します。シード固定のジェネレーターで本物のアーカイブを作り、マニフェストとアーカイブを一度に一通りずつ壊して、壊れた箇所がすべて指摘されることを求めます。ハードウェアもネットワークも不要です。ワークフロー「Package tests」は変更のたびに行・分岐カバレッジ付きでこれを実行し、`tools/verify_pack.py` に 100 % の下限を課します。CI の基本検査は本物のマニフェストに対して `python tools/verify_pack.py` を実行します。
 
 ## 📂 リポジトリの構成
 
