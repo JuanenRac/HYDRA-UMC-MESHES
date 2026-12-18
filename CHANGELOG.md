@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.4] - The package check runs as a program under test, with a coverage floor of 100 percent
+
 - **The shared project tool is refreshed:** `doctor` counts a CHANGELOG note written right under the version heading, and the ecosystem release check reports a clear problem when `repositories` is not a list.
 - **The README is regenerated from its source:** the iOS app is listed as SwiftUI, and the status table and the "At a glance" section carry 72 tests.
 
