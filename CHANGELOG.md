@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- The name and e-mail of the author are now in the file headers.
+
 ## [0.1.4] - The package check runs as a program under test, with a coverage floor of 100 percent
 
 - **The shared project tool is refreshed:** `doctor` counts a CHANGELOG note written right under the version heading, and the ecosystem release check reports a clear problem when `repositories` is not a list.

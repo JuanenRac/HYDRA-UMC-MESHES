@@ -1,3 +1,5 @@
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
+# GPL-3.0-or-later - see LICENSE
 """The content of an archive is checked without unpacking it, and a copy of the manifest is compared."""
 import hashlib
 import io
