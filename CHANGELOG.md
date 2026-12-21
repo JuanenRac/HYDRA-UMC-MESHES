@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- A `.gitattributes` file keeps the line endings consistent on every platform.
+
 ### Changed
 
 - The name and e-mail of the author are now in the file headers.
