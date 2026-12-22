@@ -6,6 +6,7 @@
 
 ### Changed
 
+- The lock of the shared tools records the current text of `tools/status_lights.py` and `tools/universal_readme_check.py`.
 - The name and e-mail of the author are now in the file headers.
 
 ## [0.1.4] - The package check runs as a program under test, with a coverage floor of 100 percent
