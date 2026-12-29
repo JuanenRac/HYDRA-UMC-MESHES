@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- READMEs: the safety note says which real machines motion commands have moved (a 3D printer and a pick and place machine, not a CNC or a laser).
+
 - A `.gitattributes` file keeps the line endings consistent on every platform.
 
 ### Changed
